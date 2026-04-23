@@ -14,14 +14,6 @@
             this._product = new Car();
         }
 
-        public Car GetProduct()
-        {
-            Car result = this._product;
-            this.Reset();
-
-            return result;
-        }
-
         public void BuildEngine()
         {
             throw new NotImplementedException();
